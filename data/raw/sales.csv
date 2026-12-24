@@ -1,0 +1,375 @@
+pedido_id,data,cliente_id,categoria,produto,quantidade,preco_unitario,cidade,status
+PED-0001,2025-09-04,CLI-087,Eletronicos,Mouse Sem Fio,1,113.52,Porto Alegre,concluido
+PED-0002,2025-08-19,CLI-072,Eletronicos,Fone Bluetooth,1,180.41,Curitiba, concluido 
+PED-0003,2025-04-10,CLI-020,Moda,Camiseta Basica,2,66.41,Rio de Janeiro,CONCLUIDO
+PED-0004,2025-02-21,CLI-094,Casa e Decoracao,Cafeteira Eletrica,2,279.0,Salvador,concluido
+PED-0005,2025-12-19,CLI-111,Casa e Decoracao,Kit Organizadores,3,84.9,Curitiba,Concluído
+PED-0006,2025-09-26,CLI-111,Eletronicos,Teclado Mecanico,4,329.0,Salvador,CONCLUIDO
+PED-0007,2025-07-04,CLI-090,Esportes,Garrafa Termica,1,89.9,Curitiba, pendente
+PED-0008,2025-02-08,CLI-119,Moda,Bone Aba Curva,1,56.9,Rio de Janeiro,Concluído
+PED-0009,2025-09-19,CLI-052,Esportes,Tapete de Yoga,3,104.41,Salvador,Concluído
+PED-0010,01/12/2025,CLI-118,Moda,Tenis Casual,2,284.05,Rio de Janeiro,Concluído
+PED-0011,2025-04-27,CLI-115,Eletronicos,Webcam Full HD,1,261.45,Belo Horizonte,CONCLUIDO
+PED-0012,2025-04-10,CLI-015,Livros,IA Aplicada,1,135.0,Sao Paulo,Concluído
+PED-0013,2025-10-24,CLI-068,Casa e Decoracao,Luminaria de Mesa,1,129.9,Florianopolis,concluido
+PED-0014,2025-09-18,CLI-038,Eletronicos,Webcam Full HD,2,249.0,Rio de Janeiro, concluido 
+PED-0015,2025-01-03,CLI-014,Esportes,Kit Elasticos,2,83.48,Belo Horizonte,Cancelado
+PED-0016,2025-11-08,CLI-100,Moda,Jaqueta Jeans,1,237.41,Sao Paulo,pendente
+PED-0017,2025-08-22,CLI-040, Casa e Decoracao ,Luminaria de Mesa,3,129.9,Salvador,Concluído
+PED-0018,2025-11-20,CLI-069,Livros,Python para Dados,2,89.0,Florianopolis,Concluído
+PED-0019,2025-09-11,CLI-028,Livros,Estatistica Pratica,1,115.0,Curitiba, pendente
+PED-0020,21/09/2025,CLI-016,Moda,Mochila Urbana,1,189.0,Belo Horizonte,concluido
+PED-0021,2025-05-24,CLI-081,Moda,Jaqueta Jeans,1,262.4,Sao Paulo,concluido
+PED-0022,2025-11-28,CLI-028,Esportes,Tapete de Yoga,1,115.4,Curitiba, concluido 
+PED-0023,2025-04-19,CLI-046,Casa e Decoracao,Quadro Minimalista,1,90.25, Curitiba, concluido 
+PED-0024,2025-11-15,CLI-111,Eletronicos,Fone Bluetooth,1,170.91,Rio de Janeiro,Concluído
+PED-0025,2025-03-30,CLI-119,Casa e Decoracao,Quadro Minimalista,1,90.25,Sao Paulo,concluido
+PED-0026,2025-01-29,CLI-022,Livros,Python para Dados,3,80.1,Salvador, concluido 
+PED-0027,2025-04-08,CLI-034,Casa e Decoracao,Luminaria de Mesa,1,123.41,Florianopolis,Pendente
+PED-0028,2025-05-05,CLI-008,Moda,Bone Aba Curva,1,59.9,Rio de Janeiro,concluido
+PED-0029,2025-10-10,CLI-021,Eletronicos,Webcam Full HD,1,249.0,Salvador,concluido
+PED-0030,11/11/2025,CLI-073,Eletronicos,Fone Bluetooth,1,180.41,Florianopolis,concluido
+PED-0031,2025-08-29,CLI-027,Casa e Decoracao,Kit Organizadores,1,89.15,Recife,CONCLUIDO
+PED-0032,2025-04-17,CLI-010,Casa e Decoracao,Cafeteira Eletrica,1,279.0,Porto Alegre,concluido
+PED-0033,2025-02-09,CLI-113,Eletronicos,Mouse Sem Fio,3,113.52,Recife,CONCLUIDO
+PED-0034,2025-03-17,CLI-068, Esportes ,Kit Elasticos,4,83.48,Salvador,CONCLUIDO
+PED-0035,2025-12-06,CLI-071,Eletronicos,Teclado Mecanico,1,329.0,Sao Paulo,CONCLUIDO
+PED-0036,2025-08-24,CLI-117,Moda,Jaqueta Jeans,1,249.9,Sao Paulo,cancelado
+PED-0037,2025-09-03,CLI-034,Esportes,Tapete de Yoga,1,98.91,Sao Paulo, concluido 
+PED-0038,2025-08-06,CLI-116,Casa e Decoracao,Luminaria de Mesa,1,116.91,Recife,concluido
+PED-0039,2025-11-06,CLI-116,Moda,Jaqueta Jeans,1,249.9,Rio de Janeiro,pendente
+PED-0040,26/11/2025,CLI-112,Eletronicos,Teclado Mecanico,1,296.1,Belo Horizonte,Concluído
+PED-0041,2025-12-05,CLI-095,Eletronicos,Teclado Mecanico,3,312.55,Sao Paulo,Pendente
+PED-0042,2025-10-27,CLI-049,Esportes,Garrafa Termica,1,89.9,Porto Alegre,Cancelado
+PED-0043,2025-04-11,CLI-030,Esportes,Bola de Futebol,1,139.0,Salvador,Concluído
+PED-0044,2025-06-15,CLI-087,Eletronicos,Fone Bluetooth,1,189.9,Belo Horizonte, pendente
+PED-0045,2025-05-22,CLI-005,Eletronicos,Mouse Sem Fio,2,113.52,Florianopolis, concluido 
+PED-0046,2025-05-27,CLI-116,Esportes,Bola de Futebol,4,145.95, Sao Paulo,CONCLUIDO
+PED-0047,2025-01-26,CLI-095,Casa e Decoracao,Kit Organizadores,2,89.15,Florianopolis,CONCLUIDO
+PED-0048,2025-06-26,CLI-093,Livros,Arquitetura de Software,1,135.45,Salvador,CANCELADO
+PED-0049,2025-05-14,CLI-086,Casa e Decoracao,Quadro Minimalista,1,95.0,Sao Paulo, pendente
+PED-0050,10/10/2025,CLI-039,Eletronicos,Webcam Full HD,1,249.0,Salvador, concluido 
+PED-0051,2025-10-22,CLI-066, Moda ,Tenis Casual,1,299.0,Curitiba,Concluído
+PED-0052,2025-09-11,CLI-031,Eletronicos,Webcam Full HD,1,249.0,Florianopolis,Concluído
+PED-0053,2025-10-28,CLI-099,Eletronicos,Fone Bluetooth,4,180.41,Curitiba, concluido 
+PED-0054,2025-11-22,CLI-089,Moda,Mochila Urbana,1,189.0,Sao Paulo,concluido
+PED-0055,2025-10-19,CLI-109,Eletronicos,Webcam Full HD,1,249.0,Sao Paulo,Concluído
+PED-0056,2025-10-27,CLI-057,Moda,Bone Aba Curva,1,62.9,Porto Alegre, concluido 
+PED-0057,2025-11-05,CLI-108,Moda,Jaqueta Jeans,1,249.9,Porto Alegre, concluido 
+PED-0058,2025-08-31,CLI-115,Eletronicos,Fone Bluetooth,1,189.9,Rio de Janeiro,Concluído
+PED-0059,2025-03-14,CLI-070,Casa e Decoracao,Jogo de Toalhas,1,151.05,Rio de Janeiro,concluido
+PED-0060,05/04/2025,CLI-049,Casa e Decoracao,Kit Organizadores,3,76.41,Porto Alegre,CONCLUIDO
+PED-0061,2025-05-10,CLI-078,Casa e Decoracao,Quadro Minimalista,2,99.75,Belo Horizonte,Cancelado
+PED-0062,2025-04-10,CLI-052,Casa e Decoracao,Luminaria de Mesa,1,129.9,Curitiba, concluido 
+PED-0063,2025-12-03,CLI-085,Livros,IA Aplicada,3,121.5,Curitiba, concluido 
+PED-0064,2025-03-08,CLI-042,Casa e Decoracao,Luminaria de Mesa,1,129.9,Sao Paulo, concluido 
+PED-0065,2025-05-02,CLI-096,Livros,Storytelling com Dados,3,98.0,Belo Horizonte,CONCLUIDO
+PED-0066,2025-04-12,CLI-003,Eletronicos,Fone Bluetooth,4,170.91,Sao Paulo,Concluído
+PED-0067,2025-03-04,CLI-048,Moda,Bone Aba Curva,1,56.9,Sao Paulo,concluido
+PED-0068,2025-10-19,CLI-074, Eletronicos ,Mouse Sem Fio,2,107.55,Recife, concluido 
+PED-0069,2025-06-14,CLI-014,Moda,Camiseta Basica,2,73.4, Curitiba,CONCLUIDO
+PED-0070,11/11/2025,CLI-055,Moda,Camiseta Basica,2,73.4,Rio de Janeiro,concluido
+PED-0071,2025-07-22,CLI-082,Casa e Decoracao,Quadro Minimalista,1,95.0,Florianopolis,Cancelado
+PED-0072,2025-09-26,CLI-100,Casa e Decoracao,Kit Organizadores,2,84.9,Recife, concluido 
+PED-0073,2025-11-03,CLI-113,Moda,Tenis Casual,3,284.05,Sao Paulo, concluido 
+PED-0074,2025-08-12,CLI-063,Moda,Tenis Casual,1,269.1,Rio de Janeiro,CONCLUIDO
+PED-0075,2025-05-25,CLI-011,Livros,Arquitetura de Software,1,135.45,Florianopolis, concluido 
+PED-0076,2025-07-16,CLI-038,Esportes,Bola de Futebol,1,139.0,Sao Paulo,Concluído
+PED-0077,2025-05-13,CLI-096,Moda,Mochila Urbana,1,198.45,Rio de Janeiro,CONCLUIDO
+PED-0078,2025-09-25,CLI-016,Eletronicos,Mouse Sem Fio,1,113.52,Sao Paulo,Concluído
+PED-0079,2025-03-30,CLI-037,Esportes,Kit Elasticos,4,83.48,Belo Horizonte,pendente
+PED-0080,09/05/2025,CLI-006,Casa e Decoracao,Cafeteira Eletrica,2,251.1,Sao Paulo, pendente
+PED-0081,2025-05-07,CLI-061,Livros,Storytelling com Dados,3,88.2,Belo Horizonte,CONCLUIDO
+PED-0082,2025-03-27,CLI-010,Eletronicos,Monitor 24pol,3,809.1,Rio de Janeiro,concluido
+PED-0083,2025-03-14,CLI-098,Esportes,Kit Elasticos,4,71.55,Sao Paulo,Concluído
+PED-0084,2025-10-18,CLI-040,Casa e Decoracao,Quadro Minimalista,3,95.0,Florianopolis,concluido
+PED-0085,2025-08-26,CLI-031, Esportes ,Garrafa Termica,1,85.41,Sao Paulo,concluido
+PED-0086,2025-03-16,CLI-091,Casa e Decoracao,Kit Organizadores,1,84.9,Sao Paulo, concluido 
+PED-0087,2025-02-08,CLI-055,Eletronicos,Mouse Sem Fio,2,125.48,Recife,Concluído
+PED-0088,2025-09-07,CLI-077,Livros,Estatistica Pratica,1,103.5,Salvador,CONCLUIDO
+PED-0089,2025-06-29,CLI-064,Casa e Decoracao,Cafeteira Eletrica,4,279.0,Belo Horizonte,concluido
+PED-0090,23/11/2025,CLI-087,Esportes,Smartband Esportiva,1,219.9,Sao Paulo,CANCELADO
+PED-0091,2025-08-18,CLI-061,Eletronicos,Mouse Sem Fio,1,125.48,Porto Alegre, concluido 
+PED-0092,2025-12-02,CLI-012,Eletronicos,Webcam Full HD,2,249.0, Belo Horizonte, concluido 
+PED-0093,2025-05-22,CLI-085,Moda,Jaqueta Jeans,1,249.9,Belo Horizonte, pendente
+PED-0094,2025-01-22,CLI-111,Eletronicos,Mouse Sem Fio,1,119.5,Porto Alegre,concluido
+PED-0095,2025-09-10,CLI-097,Moda,Mochila Urbana,1,170.1,Rio de Janeiro, concluido 
+PED-0096,2025-10-13,CLI-090,Eletronicos,Webcam Full HD,3,236.55,Rio de Janeiro,concluido
+PED-0097,2025-12-19,CLI-053,Moda,Jaqueta Jeans,1,237.41,Sao Paulo,concluido
+PED-0098,2025-07-07,CLI-091,Eletronicos,Teclado Mecanico,3,329.0,Rio de Janeiro, concluido 
+PED-0099,2025-12-21,CLI-066,Eletronicos,Webcam Full HD,1,236.55,Recife,Concluído
+PED-0100,15/11/2025,CLI-106,Eletronicos,Monitor 24pol,3,899.0,Belo Horizonte,CONCLUIDO
+PED-0101,2025-11-07,CLI-043,Moda,Mochila Urbana,1,179.55,Belo Horizonte, concluido 
+PED-0102,2025-07-04,CLI-100, Casa e Decoracao ,Jogo de Toalhas,2,151.05,Sao Paulo,CONCLUIDO
+PED-0103,2025-10-08,CLI-084,Moda,Mochila Urbana,4,189.0,Salvador,Pendente
+PED-0104,2025-12-17,CLI-057,Eletronicos,Webcam Full HD,3,249.0,Recife, concluido 
+PED-0105,2025-01-11,CLI-044,Eletronicos,Teclado Mecanico,1,296.1,Florianopolis, concluido 
+PED-0106,2025-09-08,CLI-114,Esportes,Smartband Esportiva,4,219.9,Curitiba,concluido
+PED-0107,2025-08-28,CLI-013,Eletronicos,Mouse Sem Fio,2,113.52,Rio de Janeiro,concluido
+PED-0108,2025-06-30,CLI-046,Moda,Camiseta Basica,1,62.91,Sao Paulo,Concluído
+PED-0109,2025-04-19,CLI-049,Casa e Decoracao,Jogo de Toalhas,1,151.05,Curitiba,Concluído
+PED-0110,19/07/2025,CLI-086,Moda,Jaqueta Jeans,2,249.9,Rio de Janeiro, concluido 
+PED-0111,2025-11-27,CLI-076,Moda,Jaqueta Jeans,1,224.91,Rio de Janeiro, concluido 
+PED-0112,2025-09-21,CLI-014,Casa e Decoracao,Cafeteira Eletrica,4,265.05,Salvador,CONCLUIDO
+PED-0113,2025-08-14,CLI-036,Livros,Arquitetura de Software,4,116.1,Curitiba,concluido
+PED-0114,2025-11-30,CLI-082,Esportes,Kit Elasticos,2,75.52,Rio de Janeiro,CONCLUIDO
+PED-0115,2025-09-17,CLI-040,Esportes,Garrafa Termica,3,80.91, Curitiba,concluido
+PED-0116,2025-08-16,CLI-026,Esportes,Tapete de Yoga,1,109.9,Rio de Janeiro,CONCLUIDO
+PED-0117,2025-07-30,CLI-104,Livros,Estatistica Pratica,3,115.0,Florianopolis,CONCLUIDO
+PED-0118,2025-10-27,CLI-087,Casa e Decoracao,Luminaria de Mesa,2,123.41,Sao Paulo, concluido 
+PED-0119,2025-12-17,CLI-069, Esportes ,Kit Elasticos,2,71.55,Sao Paulo,CONCLUIDO
+PED-0120,15/09/2025,CLI-014,Moda,Bone Aba Curva,3,59.9,Florianopolis, concluido 
+PED-0121,2025-01-16,CLI-009,Livros,IA Aplicada,3,135.0,Sao Paulo, concluido 
+PED-0122,2025-11-29,CLI-039,Casa e Decoracao,Quadro Minimalista,1,85.5,Florianopolis,pendente
+PED-0123,2025-02-19,CLI-096,Livros,Estatistica Pratica,1,115.0,Curitiba, concluido 
+PED-0124,2025-08-18,CLI-036,Esportes,Bola de Futebol,3,125.1,Curitiba,CONCLUIDO
+PED-0125,2025-04-09,CLI-070,Casa e Decoracao,Jogo de Toalhas,1,159.0,Curitiba,CANCELADO
+PED-0126,2025-06-01,CLI-012,Casa e Decoracao,Jogo de Toalhas,4,143.1,Salvador,concluido
+PED-0127,2025-01-29,CLI-071,Casa e Decoracao,Jogo de Toalhas,1,166.95,Salvador,Concluído
+PED-0128,2025-10-30,CLI-019,Eletronicos,Teclado Mecanico,1,345.45,Salvador, pendente
+PED-0129,2025-04-22,CLI-031,Eletronicos,Fone Bluetooth,1,180.41,Porto Alegre,concluido
+PED-0130,23/03/2025,CLI-058,Eletronicos,Monitor 24pol,1,943.95,Sao Paulo,concluido
+PED-0131,2025-07-03,CLI-085,Eletronicos,Webcam Full HD,2,224.1,Recife, concluido 
+PED-0132,2025-09-06,CLI-092,Eletronicos,Monitor 24pol,1,899.0,Sao Paulo,cancelado
+PED-0133,2025-11-26,CLI-075,Casa e Decoracao,Jogo de Toalhas,1,143.1,Curitiba,CONCLUIDO
+PED-0134,2025-06-08,CLI-102,Moda,Tenis Casual,1,299.0,Rio de Janeiro,Concluído
+PED-0135,2025-06-26,CLI-094,Livros,Storytelling com Dados,3,98.0,Rio de Janeiro, concluido 
+PED-0136,2025-05-15,CLI-012, Eletronicos ,Teclado Mecanico,1,329.0,Salvador,CONCLUIDO
+PED-0137,2025-10-30,CLI-053,Moda,Bone Aba Curva,2,62.9,Curitiba, concluido 
+PED-0138,2025-11-17,CLI-065,Esportes,Kit Elasticos,1,83.48, Sao Paulo, concluido 
+PED-0139,2025-04-12,CLI-029,Eletronicos,Webcam Full HD,1,249.0,Sao Paulo,CANCELADO
+PED-0140,20/12/2025,CLI-107,Esportes,Smartband Esportiva,1,230.9,Recife,concluido
+PED-0141,2025-03-26,CLI-019,Moda,Tenis Casual,1,299.0,Sao Paulo, concluido 
+PED-0142,2025-02-07,CLI-054,Esportes,Tapete de Yoga,2,98.91,Sao Paulo,Concluído
+PED-0143,2025-06-05,CLI-021,Esportes,Smartband Esportiva,1,230.9,Sao Paulo,concluido
+PED-0144,2025-09-16,CLI-028,Eletronicos,Monitor 24pol,2,899.0,Rio de Janeiro,concluido
+PED-0145,2025-05-27,CLI-029,Eletronicos,Webcam Full HD,1,249.0,Rio de Janeiro,concluido
+PED-0146,2025-01-06,CLI-016,Casa e Decoracao,Jogo de Toalhas,2,151.05,Rio de Janeiro, concluido 
+PED-0147,2025-03-24,CLI-046,Casa e Decoracao,Jogo de Toalhas,1,166.95,Curitiba,concluido
+PED-0148,2025-06-28,CLI-091,Casa e Decoracao,Luminaria de Mesa,2,129.9,Belo Horizonte,CONCLUIDO
+PED-0149,2025-02-27,CLI-107,Eletronicos,Mouse Sem Fio,2,113.52,Curitiba,CONCLUIDO
+PED-0150,15/02/2025,CLI-051,Esportes,Garrafa Termica,2,89.9,Belo Horizonte,CANCELADO
+PED-0151,2025-05-25,CLI-066,Casa e Decoracao,Jogo de Toalhas,1,143.1,Sao Paulo,CONCLUIDO
+PED-0152,2025-05-29,CLI-023,Livros,Estatistica Pratica,1,109.25,Sao Paulo,concluido
+PED-0153,2025-03-24,CLI-058, Esportes ,Bola de Futebol,2,139.0,Porto Alegre,CONCLUIDO
+PED-0154,2025-11-15,CLI-039,Moda,Jaqueta Jeans,1,249.9,Rio de Janeiro,concluido
+PED-0155,2025-05-29,CLI-037,Eletronicos,Monitor 24pol,1,899.0,Rio de Janeiro,concluido
+PED-0156,2025-08-27,CLI-115,Moda,Mochila Urbana,1,198.45,Salvador,Concluído
+PED-0157,2025-05-18,CLI-108,Casa e Decoracao,Jogo de Toalhas,1,143.1,Salvador,concluido
+PED-0158,2025-07-21,CLI-079,Eletronicos,Teclado Mecanico,4,329.0,Belo Horizonte,CONCLUIDO
+PED-0159,2025-12-02,CLI-043,Casa e Decoracao,Cafeteira Eletrica,1,292.95,Curitiba,concluido
+PED-0160,08/08/2025,CLI-075,Casa e Decoracao,Cafeteira Eletrica,3,292.95,Rio de Janeiro,CONCLUIDO
+PED-0161,2025-05-14,CLI-040,Moda,Mochila Urbana,2,179.55, Recife,CONCLUIDO
+PED-0162,2025-10-30,CLI-047,Moda,Bone Aba Curva,2,53.91,Rio de Janeiro,CONCLUIDO
+PED-0163,2025-03-26,CLI-010,Eletronicos,Monitor 24pol,1,854.05,Sao Paulo,concluido
+PED-0164,2025-07-22,CLI-080,Moda,Bone Aba Curva,2,53.91,Recife, concluido 
+PED-0165,2025-03-15,CLI-047,Eletronicos,Webcam Full HD,2,236.55,Sao Paulo,Concluído
+PED-0166,2025-12-18,CLI-104,Moda,Mochila Urbana,1,179.55,Rio de Janeiro,Concluído
+PED-0167,2025-06-04,CLI-065,Livros,Storytelling com Dados,2,98.0,Porto Alegre,Concluído
+PED-0168,2025-10-31,CLI-048,Esportes,Garrafa Termica,1,89.9,Belo Horizonte,concluido
+PED-0169,2025-09-28,CLI-058,Moda,Camiseta Basica,1,69.9,Sao Paulo,cancelado
+PED-0170,05/11/2025,CLI-054, Eletronicos ,Teclado Mecanico,3,329.0,Recife,CONCLUIDO
+PED-0171,2025-04-16,CLI-108,Livros,Arquitetura de Software,1,122.55,Recife,CONCLUIDO
+PED-0172,2025-10-23,CLI-091,Eletronicos,Mouse Sem Fio,2,119.5,Sao Paulo,concluido
+PED-0173,2025-11-28,CLI-068,Eletronicos,Teclado Mecanico,1,312.55,Porto Alegre,CONCLUIDO
+PED-0174,2025-04-17,CLI-009,Eletronicos,Teclado Mecanico,2,329.0,Curitiba, concluido 
+PED-0175,2025-08-21,CLI-055,Eletronicos,Webcam Full HD,1,261.45,Sao Paulo,CONCLUIDO
+PED-0176,2025-04-18,CLI-068,Casa e Decoracao,Luminaria de Mesa,4,136.4,Sao Paulo,concluido
+PED-0177,2025-06-12,CLI-101,Casa e Decoracao,Quadro Minimalista,1,95.0,Sao Paulo,Concluído
+PED-0178,2025-10-05,CLI-044,Moda,Bone Aba Curva,1,59.9,Rio de Janeiro,cancelado
+PED-0179,2025-11-05,CLI-100,Moda,Mochila Urbana,2,179.55,Sao Paulo,pendente
+PED-0180,08/05/2025,CLI-051,Eletronicos,Teclado Mecanico,1,296.1,Rio de Janeiro, pendente
+PED-0181,2025-07-11,CLI-111,Eletronicos,Teclado Mecanico,1,329.0,Porto Alegre,CONCLUIDO
+PED-0182,2025-03-03,CLI-024,Casa e Decoracao,Quadro Minimalista,3,95.0,Rio de Janeiro, concluido 
+PED-0183,2025-06-04,CLI-078,Esportes,Kit Elasticos,2,71.55,Sao Paulo,pendente
+PED-0184,2025-08-04,CLI-078,Casa e Decoracao,Luminaria de Mesa,2,129.9, Rio de Janeiro,Concluído
+PED-0185,2025-09-21,CLI-082,Casa e Decoracao,Luminaria de Mesa,2,129.9,Rio de Janeiro,pendente
+PED-0186,2025-02-09,CLI-004,Moda,Tenis Casual,2,313.95,Curitiba, concluido 
+PED-0187,2025-01-21,CLI-078, Eletronicos ,Mouse Sem Fio,1,119.5,Belo Horizonte, concluido 
+PED-0188,2025-12-12,CLI-041,Casa e Decoracao,Luminaria de Mesa,1,136.4,Rio de Janeiro,Concluído
+PED-0189,2025-12-15,CLI-016,Eletronicos,Teclado Mecanico,1,329.0,Recife,CONCLUIDO
+PED-0190,25/09/2025,CLI-026,Eletronicos,Webcam Full HD,2,249.0,Florianopolis,concluido
+PED-0191,2025-07-03,CLI-041,Livros,Storytelling com Dados,2,88.2,Florianopolis,concluido
+PED-0192,2025-08-06,CLI-082,Eletronicos,Mouse Sem Fio,2,113.52,Recife,CONCLUIDO
+PED-0193,2025-07-23,CLI-047,Eletronicos,Teclado Mecanico,1,312.55,Belo Horizonte,CONCLUIDO
+PED-0194,2025-07-09,CLI-051,Livros,Estatistica Pratica,3,120.75,Sao Paulo, pendente
+PED-0195,2025-07-12,CLI-083,Casa e Decoracao,Quadro Minimalista,1,99.75,Florianopolis, concluido 
+PED-0196,2025-09-18,CLI-056,Casa e Decoracao,Kit Organizadores,1,89.15,Florianopolis,concluido
+PED-0197,2025-11-05,CLI-029,Moda,Tenis Casual,1,284.05,Recife,CONCLUIDO
+PED-0198,2025-11-10,CLI-069,Eletronicos,Webcam Full HD,1,249.0,Rio de Janeiro,Concluído
+PED-0199,2025-08-20,CLI-108,Moda,Jaqueta Jeans,2,262.4,Curitiba,pendente
+PED-0200,03/11/2025,CLI-074,Eletronicos,Fone Bluetooth,1,199.4,Sao Paulo,concluido
+PED-0201,2025-07-19,CLI-088,Moda,Tenis Casual,1,299.0,Salvador, concluido 
+PED-0202,2025-02-09,CLI-078,Eletronicos,Monitor 24pol,1,899.0,Sao Paulo,CONCLUIDO
+PED-0203,2025-10-05,CLI-014,Esportes,Bola de Futebol,2,132.05,Belo Horizonte, concluido 
+PED-0204,2025-03-02,CLI-111, Casa e Decoracao ,Jogo de Toalhas,1,143.1,Florianopolis,Concluído
+PED-0205,2025-12-16,CLI-021,Livros,Arquitetura de Software,2,135.45,Sao Paulo, concluido 
+PED-0206,2025-07-19,CLI-031,Casa e Decoracao,Luminaria de Mesa,4,116.91,Belo Horizonte,CONCLUIDO
+PED-0207,2025-01-28,CLI-014,Eletronicos,Webcam Full HD,1,249.0, Sao Paulo,CONCLUIDO
+PED-0208,2025-10-03,CLI-025,Esportes,Kit Elasticos,1,71.55,Belo Horizonte,CONCLUIDO
+PED-0209,2025-02-09,CLI-079,Moda,Bone Aba Curva,3,59.9,Curitiba,concluido
+PED-0210,13/06/2025,CLI-026,Esportes,Kit Elasticos,3,83.48,Porto Alegre, concluido 
+PED-0211,2025-07-20,CLI-020,Eletronicos,Teclado Mecanico,2,329.0,Belo Horizonte,Concluído
+PED-0212,2025-05-20,CLI-039,Moda,Jaqueta Jeans,4,249.9,Porto Alegre, concluido 
+PED-0213,2025-09-27,CLI-054,Eletronicos,Fone Bluetooth,1,189.9,Sao Paulo,concluido
+PED-0214,2025-08-21,CLI-062,Eletronicos,Webcam Full HD,1,261.45,Sao Paulo, concluido 
+PED-0215,2025-03-13,CLI-003,Moda,Camiseta Basica,4,73.4,Sao Paulo, concluido 
+PED-0216,2025-03-14,CLI-112,Moda,Mochila Urbana,2,198.45,Recife,CANCELADO
+PED-0217,2025-02-04,CLI-068,Eletronicos,Teclado Mecanico,1,345.45,Curitiba,Concluído
+PED-0218,2025-07-06,CLI-088,Moda,Bone Aba Curva,2,59.9,Salvador,CONCLUIDO
+PED-0219,2025-08-26,CLI-039,Eletronicos,Teclado Mecanico,1,329.0,Sao Paulo,Concluído
+PED-0220,21/09/2025,CLI-093,Casa e Decoracao,Quadro Minimalista,2,95.0,Recife,concluido
+PED-0221,2025-08-14,CLI-038, Moda ,Mochila Urbana,4,189.0,Salvador,concluido
+PED-0222,2025-05-27,CLI-035,Casa e Decoracao,Cafeteira Eletrica,1,279.0,Salvador, pendente
+PED-0223,2025-04-30,CLI-068,Eletronicos,Webcam Full HD,1,236.55,Curitiba,Concluído
+PED-0224,2025-01-30,CLI-071,Casa e Decoracao,Quadro Minimalista,2,85.5,Sao Paulo,pendente
+PED-0225,2025-06-18,CLI-037,Livros,Storytelling com Dados,2,98.0,Porto Alegre,concluido
+PED-0226,2025-11-29,CLI-120,Eletronicos,Webcam Full HD,1,236.55,Porto Alegre,Concluído
+PED-0227,2025-06-21,CLI-096,Esportes,Tapete de Yoga,2,109.9,Sao Paulo,Pendente
+PED-0228,2025-11-19,CLI-037,Eletronicos,Webcam Full HD,1,261.45,Florianopolis, concluido 
+PED-0229,2025-11-23,CLI-043,Eletronicos,Webcam Full HD,1,249.0,Salvador, concluido 
+PED-0230,07/09/2025,CLI-097,Moda,Camiseta Basica,2,69.9, Belo Horizonte, concluido 
+PED-0231,2025-11-04,CLI-018,Moda,Camiseta Basica,2,69.9,Sao Paulo,Concluído
+PED-0232,2025-01-06,CLI-093,Casa e Decoracao,Quadro Minimalista,4,95.0,Rio de Janeiro,CONCLUIDO
+PED-0233,2025-09-09,CLI-088,Moda,Camiseta Basica,1,62.91,Sao Paulo,CONCLUIDO
+PED-0234,2025-09-21,CLI-018,Moda,Tenis Casual,2,299.0,Sao Paulo, concluido 
+PED-0235,2025-10-09,CLI-103,Moda,Mochila Urbana,3,198.45,Porto Alegre,Concluído
+PED-0236,2025-10-14,CLI-047,Moda,Bone Aba Curva,1,53.91,Belo Horizonte,concluido
+PED-0237,2025-02-03,CLI-042,Moda,Bone Aba Curva,2,56.9,Sao Paulo,Cancelado
+PED-0238,2025-02-27,CLI-104, Eletronicos ,Webcam Full HD,1,249.0,Belo Horizonte,Concluído
+PED-0239,2025-07-24,CLI-093,Casa e Decoracao,Luminaria de Mesa,1,136.4,Salvador,CONCLUIDO
+PED-0240,31/10/2025,CLI-009,Esportes,Smartband Esportiva,1,197.91,Rio de Janeiro,concluido
+PED-0241,2025-12-07,CLI-018,Eletronicos,Monitor 24pol,1,809.1,Sao Paulo, concluido 
+PED-0242,2025-06-06,CLI-085,Livros,Storytelling com Dados,1,98.0,Curitiba,cancelado
+PED-0243,2025-09-09,CLI-029,Casa e Decoracao,Jogo de Toalhas,1,166.95,Sao Paulo,cancelado
+PED-0244,2025-12-21,CLI-032,Casa e Decoracao,Kit Organizadores,1,84.9,Salvador,Concluído
+PED-0245,2025-05-01,CLI-099,Livros,Python para Dados,2,80.1,Rio de Janeiro,pendente
+PED-0246,2025-04-18,CLI-112,Eletronicos,Webcam Full HD,1,224.1,Curitiba,concluido
+PED-0247,2025-06-16,CLI-030,Eletronicos,Teclado Mecanico,1,296.1,Florianopolis,CANCELADO
+PED-0248,2025-08-14,CLI-085,Moda,Tenis Casual,1,284.05,Sao Paulo, concluido 
+PED-0249,2025-05-10,CLI-064,Eletronicos,Webcam Full HD,2,236.55,Rio de Janeiro,CONCLUIDO
+PED-0250,09/12/2025,CLI-039,Moda,Bone Aba Curva,2,59.9,Rio de Janeiro, concluido 
+PED-0251,2025-04-18,CLI-054,Eletronicos,Teclado Mecanico,3,329.0,Belo Horizonte,Concluído
+PED-0252,2025-06-11,CLI-012,Eletronicos,Mouse Sem Fio,3,107.55,Salvador,Concluído
+PED-0253,2025-01-30,CLI-103,Casa e Decoracao,Kit Organizadores,1,89.15, Sao Paulo,Concluído
+PED-0254,2025-07-13,CLI-120,Esportes,Kit Elasticos,4,79.5,Sao Paulo,concluido
+PED-0255,2025-10-09,CLI-031, Esportes ,Garrafa Termica,2,94.4,Rio de Janeiro,CONCLUIDO
+PED-0256,2025-06-08,CLI-064,Moda,Tenis Casual,1,299.0,Belo Horizonte, concluido 
+PED-0257,2025-10-14,CLI-111,Casa e Decoracao,Jogo de Toalhas,1,159.0,Sao Paulo,Concluído
+PED-0258,2025-01-11,CLI-026,Moda,Bone Aba Curva,2,62.9,Rio de Janeiro, concluido 
+PED-0259,2025-08-12,CLI-093,Eletronicos,Webcam Full HD,1,249.0,Salvador, concluido 
+PED-0260,06/07/2025,CLI-024,Esportes,Kit Elasticos,1,75.52,Belo Horizonte,CANCELADO
+PED-0261,2025-12-25,CLI-105,Livros,IA Aplicada,3,121.5,Sao Paulo,concluido
+PED-0262,2025-06-20,CLI-065,Esportes,Garrafa Termica,2,80.91,Sao Paulo,concluido
+PED-0263,2025-08-28,CLI-069,Moda,Bone Aba Curva,2,59.9,Sao Paulo,concluido
+PED-0264,2025-01-12,CLI-087,Esportes,Smartband Esportiva,1,219.9,Salvador,Concluído
+PED-0265,2025-02-24,CLI-105,Eletronicos,Teclado Mecanico,1,312.55,Belo Horizonte, concluido 
+PED-0266,2025-02-11,CLI-039,Livros,Storytelling com Dados,1,102.9,Curitiba,concluido
+PED-0267,2025-09-09,CLI-061,Esportes,Tapete de Yoga,1,98.91,Rio de Janeiro,concluido
+PED-0268,2025-09-25,CLI-013,Eletronicos,Monitor 24pol,2,899.0,Salvador,cancelado
+PED-0269,2025-04-14,CLI-088,Livros,IA Aplicada,1,135.0,Recife, pendente
+PED-0270,10/08/2025,CLI-097,Eletronicos,Mouse Sem Fio,4,107.55,Belo Horizonte,Cancelado
+PED-0271,2025-12-06,CLI-087,Eletronicos,Webcam Full HD,2,236.55,Salvador,Cancelado
+PED-0272,2025-06-09,CLI-013, Esportes ,Tapete de Yoga,2,115.4,Rio de Janeiro,concluido
+PED-0273,2025-05-25,CLI-082,Esportes,Smartband Esportiva,4,219.9,Rio de Janeiro, concluido 
+PED-0274,2025-07-17,CLI-049,Casa e Decoracao,Quadro Minimalista,1,95.0,Belo Horizonte,CONCLUIDO
+PED-0275,2025-10-26,CLI-082,Moda,Camiseta Basica,1,69.9,Porto Alegre, concluido 
+PED-0276,2025-05-16,CLI-014,Eletronicos,Fone Bluetooth,1,189.9, Porto Alegre,Concluído
+PED-0277,2025-06-26,CLI-071,Moda,Bone Aba Curva,1,59.9,Sao Paulo,CONCLUIDO
+PED-0278,2025-11-15,CLI-072,Eletronicos,Monitor 24pol,2,899.0,Porto Alegre,cancelado
+PED-0279,2025-08-13,CLI-064,Eletronicos,Monitor 24pol,1,854.05,Rio de Janeiro,Concluído
+PED-0280,27/06/2025,CLI-093,Casa e Decoracao,Quadro Minimalista,1,85.5,Florianopolis,Concluído
+PED-0281,2025-07-05,CLI-103,Eletronicos,Fone Bluetooth,1,189.9,Curitiba,Cancelado
+PED-0282,2025-05-23,CLI-089,Esportes,Smartband Esportiva,1,208.91,Curitiba,CONCLUIDO
+PED-0283,2025-03-25,CLI-074,Casa e Decoracao,Cafeteira Eletrica,2,279.0,Curitiba,CONCLUIDO
+PED-0284,2025-06-07,CLI-076,Esportes,Bola de Futebol,1,139.0,Belo Horizonte,pendente
+PED-0285,2025-09-18,CLI-089,Moda,Mochila Urbana,1,179.55,Rio de Janeiro, concluido 
+PED-0286,2025-09-15,CLI-055,Eletronicos,Mouse Sem Fio,1,113.52,Sao Paulo,concluido
+PED-0287,2025-07-02,CLI-112,Moda,Bone Aba Curva,1,59.9,Recife,concluido
+PED-0288,2025-10-23,CLI-099,Casa e Decoracao,Kit Organizadores,2,89.15,Sao Paulo,CONCLUIDO
+PED-0289,2025-03-20,CLI-102, Moda ,Bone Aba Curva,4,59.9,Rio de Janeiro,concluido
+PED-0290,20/02/2025,CLI-058,Eletronicos,Webcam Full HD,2,261.45,Belo Horizonte, concluido 
+PED-0291,2025-10-17,CLI-014,Moda,Bone Aba Curva,1,56.9,Sao Paulo,concluido
+PED-0292,2025-02-27,CLI-027,Livros,Estatistica Pratica,1,115.0,Rio de Janeiro,CONCLUIDO
+PED-0293,2025-07-12,CLI-091,Casa e Decoracao,Quadro Minimalista,1,95.0,Sao Paulo,CONCLUIDO
+PED-0294,2025-09-07,CLI-043,Moda,Jaqueta Jeans,1,237.41,Belo Horizonte, concluido 
+PED-0295,2025-04-15,CLI-004,Casa e Decoracao,Jogo de Toalhas,2,151.05,Rio de Janeiro,Concluído
+PED-0296,2025-07-02,CLI-104,Casa e Decoracao,Luminaria de Mesa,1,123.41,Porto Alegre,concluido
+PED-0297,2025-10-26,CLI-086,Moda,Tenis Casual,1,299.0,Sao Paulo,CANCELADO
+PED-0298,2025-12-17,CLI-046,Casa e Decoracao,Quadro Minimalista,1,99.75,Sao Paulo,CANCELADO
+PED-0299,2025-03-23,CLI-041,Moda,Tenis Casual,2,313.95, Curitiba,CONCLUIDO
+PED-0300,28/02/2025,CLI-074,Casa e Decoracao,Jogo de Toalhas,1,166.95,Curitiba,Concluído
+PED-0301,2025-07-15,CLI-024,Moda,Jaqueta Jeans,1,262.4,Rio de Janeiro, concluido 
+PED-0302,2025-08-29,CLI-072,Esportes,Tapete de Yoga,1,109.9,Salvador, concluido 
+PED-0303,2025-06-18,CLI-102,Casa e Decoracao,Quadro Minimalista,1,95.0,Belo Horizonte,CONCLUIDO
+PED-0304,2025-01-20,CLI-099,Eletronicos,Mouse Sem Fio,2,113.52,Belo Horizonte,concluido
+PED-0305,2025-08-13,CLI-098,Eletronicos,Webcam Full HD,1,249.0,Porto Alegre,Concluído
+PED-0306,2025-12-24,CLI-034, Eletronicos ,Teclado Mecanico,3,329.0,Sao Paulo,concluido
+PED-0307,2025-06-29,CLI-045,Livros,Estatistica Pratica,2,109.25,Belo Horizonte,CANCELADO
+PED-0308,2025-09-02,CLI-073,Eletronicos,Teclado Mecanico,2,312.55,Salvador,CONCLUIDO
+PED-0309,2025-08-21,CLI-066,Eletronicos,Mouse Sem Fio,2,119.5,Florianopolis, pendente
+PED-0310,31/10/2025,CLI-017,Eletronicos,Monitor 24pol,4,809.1,Salvador,Concluído
+PED-0311,2025-04-21,CLI-035,Moda,Jaqueta Jeans,1,249.9,Belo Horizonte, concluido 
+PED-0312,2025-07-03,CLI-120,Moda,Camiseta Basica,1,69.9,Sao Paulo,Cancelado
+PED-0313,2025-12-12,CLI-086,Casa e Decoracao,Luminaria de Mesa,2,116.91,Rio de Janeiro,concluido
+PED-0314,2025-10-25,CLI-037,Casa e Decoracao,Quadro Minimalista,1,90.25,Rio de Janeiro,Concluído
+PED-0315,2025-08-11,CLI-108,Casa e Decoracao,Cafeteira Eletrica,1,251.1,Curitiba,concluido
+PED-0316,2025-12-06,CLI-089,Eletronicos,Monitor 24pol,4,809.1,Rio de Janeiro,CANCELADO
+PED-0317,2025-05-11,CLI-048,Esportes,Kit Elasticos,2,71.55,Sao Paulo,Concluído
+PED-0318,2025-01-30,CLI-001,Moda,Jaqueta Jeans,2,249.9,Porto Alegre,concluido
+PED-0319,2025-03-06,CLI-016,Eletronicos,Monitor 24pol,1,809.1,Rio de Janeiro,Pendente
+PED-0320,22/09/2025,CLI-014,Casa e Decoracao,Jogo de Toalhas,1,159.0,Salvador,CONCLUIDO
+PED-0321,2025-03-08,CLI-079,Esportes,Garrafa Termica,1,85.41,Belo Horizonte, concluido 
+PED-0322,2025-05-29,CLI-028,Eletronicos,Teclado Mecanico,2,329.0, Rio de Janeiro,concluido
+PED-0323,2025-03-09,CLI-018, Eletronicos ,Monitor 24pol,4,899.0,Rio de Janeiro,concluido
+PED-0324,2025-04-21,CLI-109,Moda,Bone Aba Curva,2,59.9,Curitiba,Cancelado
+PED-0325,2025-04-05,CLI-115,Moda,Jaqueta Jeans,1,249.9,Sao Paulo,Concluído
+PED-0326,2025-07-18,CLI-002,Eletronicos,Monitor 24pol,1,943.95,Recife,Pendente
+PED-0327,2025-03-06,CLI-098,Esportes,Smartband Esportiva,1,219.9,Curitiba,concluido
+PED-0328,2025-01-12,CLI-102,Eletronicos,Mouse Sem Fio,1,113.52,Sao Paulo,CONCLUIDO
+PED-0329,2025-09-01,CLI-069,Moda,Mochila Urbana,2,189.0,Sao Paulo,Concluído
+PED-0330,02/05/2025,CLI-042,Casa e Decoracao,Kit Organizadores,4,80.66,Sao Paulo,concluido
+PED-0331,2025-05-14,CLI-015,Casa e Decoracao,Jogo de Toalhas,1,143.1,Recife,concluido
+PED-0332,2025-05-14,CLI-002,Esportes,Garrafa Termica,1,80.91,Sao Paulo,CONCLUIDO
+PED-0333,2025-07-28,CLI-112,Esportes,Kit Elasticos,1,75.52,Porto Alegre,concluido
+PED-0334,2025-10-17,CLI-074,Eletronicos,Monitor 24pol,1,899.0,Sao Paulo, concluido 
+PED-0335,2025-07-04,CLI-099,Casa e Decoracao,Quadro Minimalista,1,99.75,Sao Paulo,concluido
+PED-0336,2025-04-13,CLI-050,Moda,Camiseta Basica,1,62.91,Belo Horizonte,pendente
+PED-0337,2025-12-06,CLI-118,Esportes,Smartband Esportiva,1,219.9,Sao Paulo,CONCLUIDO
+PED-0338,2025-11-03,CLI-029,Moda,Camiseta Basica,2,73.4,Sao Paulo,cancelado
+PED-0339,2025-12-13,CLI-012,Eletronicos,Monitor 24pol,2,899.0,Rio de Janeiro,concluido
+PED-0340,04/06/2025,CLI-064, Eletronicos ,Mouse Sem Fio,1,125.48,Rio de Janeiro,pendente
+PED-0341,2025-10-05,CLI-030,Moda,Jaqueta Jeans,1,237.41,Rio de Janeiro,concluido
+PED-0342,2025-12-12,CLI-031,Eletronicos,Monitor 24pol,1,899.0,Belo Horizonte,concluido
+PED-0343,2025-12-19,CLI-109,Eletronicos,Mouse Sem Fio,1,107.55,Sao Paulo,CONCLUIDO
+PED-0344,2025-07-06,CLI-051,Esportes,Smartband Esportiva,1,197.91,Curitiba,concluido
+PED-0345,2025-06-27,CLI-103,Livros,Estatistica Pratica,1,115.0, Rio de Janeiro,CONCLUIDO
+PED-0346,2025-05-17,CLI-014,Eletronicos,Fone Bluetooth,1,180.41,Porto Alegre,Concluído
+PED-0347,2025-07-02,CLI-058,Casa e Decoracao,Luminaria de Mesa,1,136.4,Porto Alegre,CONCLUIDO
+PED-0348,2025-11-12,CLI-042,Eletronicos,Mouse Sem Fio,1,125.48,Salvador,Concluído
+PED-0349,2025-12-18,CLI-004,Casa e Decoracao,Luminaria de Mesa,1,129.9,Florianopolis,Pendente
+PED-0350,08/08/2025,CLI-016,Moda,Camiseta Basica,1,69.9,Salvador,Concluído
+PED-0351,2025-03-06,CLI-105,Esportes,Kit Elasticos,2,71.55,Sao Paulo,concluido
+PED-0352,2025-04-02,CLI-043,Moda,Jaqueta Jeans,3,224.91,Salvador, concluido 
+PED-0353,2025-01-29,CLI-055,Livros,Storytelling com Dados,1,98.0,Rio de Janeiro,Concluído
+PED-0354,2025-11-29,CLI-032,Eletronicos,Monitor 24pol,1,854.05,Curitiba, concluido 
+PED-0355,2025-06-19,CLI-026,Moda,Camiseta Basica,1,62.91,Sao Paulo,Concluído
+PED-0356,2025-09-01,CLI-070,Esportes,Tapete de Yoga,2,109.9,Rio de Janeiro,CONCLUIDO
+PED-0357,2025-12-01,CLI-029, Moda ,Mochila Urbana,1,189.0,Rio de Janeiro,CONCLUIDO
+PED-0358,2025-02-02,CLI-021,Livros,IA Aplicada,2,135.0,Florianopolis,Concluído
+PED-0359,2025-04-28,CLI-050,Esportes,Tapete de Yoga,2,104.41,Florianopolis,Concluído
+PED-0360,24/03/2025,CLI-073,Moda,Tenis Casual,1,313.95,Porto Alegre,Concluído
+PED-0253,2025-01-30,CLI-103,Casa e Decoracao,Kit Organizadores,1,89.15, Sao Paulo,Concluído
+PED-0278,2025-11-15,CLI-072,Eletronicos,Monitor 24pol,2,899.0,Porto Alegre,cancelado
+PED-0159,2025-12-02,CLI-043,Casa e Decoracao,Cafeteira Eletrica,1,292.95,Curitiba,concluido
+PED-0090,23/11/2025,CLI-087,Esportes,Smartband Esportiva,1,219.9,Sao Paulo,CANCELADO
+PED-0252,2025-06-11,CLI-012,Eletronicos,Mouse Sem Fio,3,107.55,Salvador,Concluído
+PED-0020,21/09/2025,CLI-016,Moda,Mochila Urbana,1,189.0,Belo Horizonte,concluido
+PED-0047,2025-01-26,CLI-095,Casa e Decoracao,Kit Organizadores,2,89.15,Florianopolis,CONCLUIDO
+PED-0029,2025-10-10,CLI-021,Eletronicos,Webcam Full HD,1,249.0,Salvador,concluido
+PED-0120,15/09/2025,CLI-014,Moda,Bone Aba Curva,3,59.9,Florianopolis, concluido 
+PED-0309,2025-08-21,CLI-066,Eletronicos,Mouse Sem Fio,2,119.5,Florianopolis, pendente
+PED-0113,2025-08-14,CLI-036,Livros,Arquitetura de Software,4,116.1,Curitiba,concluido
+PED-0011,2025-04-27,CLI-115,Eletronicos,Webcam Full HD,1,261.45,Belo Horizonte,CONCLUIDO
+PED-9001,,CLI-010,Eletronicos,Mouse Sem Fio,1,119.5,Sao Paulo,concluido
+PED-9002,2025-06-15,CLI-022,Moda,Camiseta Basica,2,,Curitiba,Concluído
